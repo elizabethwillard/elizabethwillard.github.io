@@ -11,4 +11,6 @@ tags: ["", "linear-transformations"]
 
 
 ### Geometric Primatives
-As
+As Points:
+Lines:
+Planes:

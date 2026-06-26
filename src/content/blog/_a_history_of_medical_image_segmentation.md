@@ -1,5 +1,5 @@
 ---
-title: A Br ief History of Image Segmentation in Medical Imaging
+title: The Primary Cilium 
 description: A review of image segmentation techniques and their applications in medical images 
 date: 2026-06-22
 tags: [computer-vision, medical, segmentation]
@@ -8,3 +8,7 @@ draft: true
 series: [Medical Imaging Segmentation]
 ---
 
+Out of the two cuts: transversal vs longitudinal 
+using transversal
+- focus on primary cilium 
+- separately focus on non-primary cilium
