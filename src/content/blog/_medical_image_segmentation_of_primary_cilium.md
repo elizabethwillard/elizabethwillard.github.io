@@ -1,14 +1,21 @@
 ---
-title: The Primary Cilium 
-description: A review of image segmentation techniques and their applications in medical images 
-date: 2026-06-22
-tags: [computer-vision, medical, segmentation]
+title: Returning to the Embedded Space 
+description: Reflections on material that has helped in the past 60 days  
+date: 2026-11-05
+tags: [computer-vision, embedded, firmware]
 categories: [Technical]
 draft: true
-series: [Medical Imaging Segmentation]
 ---
 
-Out of the two cuts: transversal vs longitudinal 
-using transversal
-- focus on primary cilium 
-- separately focus on non-primary cilium
+Making Embedded Systems - Elecia White
+
+Nand2Tetris
+
+CS:APP
+
+OSTEP
+
+Medical Instrumentation (when it arrives)
+
+
+

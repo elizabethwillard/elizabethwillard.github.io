@@ -106,7 +106,7 @@ layout = "grid"
 
 [config.home.quote]
 text = [
-  "Notes on tech and crafts"
+  "Notes, rambles, thoughts, and everything in between"
 ]
 image = "/images/eliz.jpg"
 
@@ -114,8 +114,8 @@ image = "/images/eliz.jpg"
 title = "I'm Elizabeth"
 name = ""
 body = [
-  "Currently working as a data scientist.",
-  "Born and raised in New England.",
+  "Currently working as an Embedded Software Engineer.",
+  "Born and raised in Maine, Korean-American.",
   "I love fiber arts and travel. Avid birder and reader.",
   "I want to pursue a PhD in Computational Neuroscience."
 
