@@ -14,7 +14,7 @@ categories: ["technical"]
 
  The driving force behind this phenomenon is that they can provide powerful nonlinear modelling capabilities by cascading multiple hidden layers; hence, they can more effectively fit complex correlations across time, weather, and seasonal attributes
 
-![paper_models](/public/images/figure/lstm_paper_overview1.png)
+![paper_models](/images/figure/lstm_paper_overview1.png)
 
 ## Datasets Used:
  - Real Load History
@@ -54,7 +54,7 @@ Three Layers:
     - Accepted preprocessed time-series load data and computes value through timing weight matrices 
 2. LSTM Cells accept input layer value computations
     - Notably, each LSTM cell undergoes an iterative process to update the hidden state of load demand / hour  
- ![bilstm_cell](/public/images/figure/bilstm_cell.png)
+ ![bilstm_cell](/images/figure/bilstm_cell.png)
 3. Ouput Layer:
     - Fully connected linear layer     
 
@@ -62,7 +62,7 @@ Three Layers:
 - This time they built upon their previous BiLSTM model by modifying the input layers of the model by adding a CNN layer to precede the entirety of the BiLSTM model. The convolutional operation will ideally capture local and spatiotemporal patterns 
 - The ReLU Function is "expected to improve nonlinearity of the model and learn complicated temporal patterns"
 
-![cnn_bilstm_model](/public/images/figure/cnn_bilstm_model.png)
+![cnn_bilstm_model](/images/figure/cnn_bilstm_model.png)
 
 
 The simple cnn+bilstm models and bilstm models showed the best performance out of the four model configurations they tried with and without attention. So I chose to focus on the most applicable models for experimentation. 
@@ -101,7 +101,7 @@ Accuracy Assessment Metrics:
 - MAPE
 - MAE
 - RMSE
-![block diagram of work from paper](/public/images/figure/proposed_heatwave_model_flow.png)
+![block diagram of work from paper](/images/figure/proposed_heatwave_model_flow.png)
 
 Dataset:
 - Year
