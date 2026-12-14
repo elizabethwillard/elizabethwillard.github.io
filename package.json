@@ -13,6 +13,8 @@
     "astro": "astro",
     "post:new": "tsx scripts/new-content.ts blog",
     "vibe:new": "tsx scripts/new-content.ts vibe",
+    "tags": "tsx scripts/tags.ts",
+    "img": "tsx scripts/add-image.ts",
     "lint": "eslint .",
     "format": "prettier --write .",
     "format:check": "npm run lint && prettier --check .",
