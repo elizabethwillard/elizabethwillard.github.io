@@ -1,12 +1,16 @@
 ---
 title: Getting Back up to Speed on Embedded Devices (+ Flipper Zero Review)
-description: Embedded Systems book reviews  
+description: FlipperZero 
 date: 2026-12-14
-tags: [data-science, biomedical, tech]
+tags: [tech]
 categories: [technical]
+draft: True
 ---
 
-Making Embedded Systems - Elecia White
 
-Code: Charles Petzold
+
+![Flipper Zero](../../assets/flipper_zero.jpg)
+
+
+
 

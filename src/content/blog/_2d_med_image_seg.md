@@ -6,13 +6,8 @@ tags: [data-science, biomedical, tech]
 categories: [technical]
 ---
 
-Making Embedded Systems - Elecia White
+It begins with the UNet in the seminal paper https://arxiv.org/abs/1505.04597
 
-Nand2Tetris
+But when each sample in your dataset requires so much fucking effort to arrive at what do you do when you only have a few samples?
 
-CS:APP
-
-OSTEP
-
-Medical Instrumentation (when it arrives)
-
+Data augmentation is the 
